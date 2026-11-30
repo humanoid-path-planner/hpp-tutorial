@@ -8,6 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 - [tutorials] Install HPP with robotpkg and ROS 2 from apt, remove the docker images
 - [tutorials] Update viewer instructions and screenshots for the new viser interface
+- [tutorials] Fix the link to the hpp-exec documentation
 - [tutorial_1] Install libboost-test-dev in Dockerfile.
 - [exercise_10] Import SplineGradientBased_bezier3 instead of the removed ManipulationSpline
 - [exercise_10] Expect TOPPRA to keep the path without motion
