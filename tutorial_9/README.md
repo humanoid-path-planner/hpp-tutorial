@@ -15,7 +15,7 @@ The planning problem, Gazebo setup, and pick-and-place path are the same as in
 tutorial 8. Only the execution actions change.
 
 For the full `hpp_exec` API, see the
-[hpp-exec documentation](https://gepetto.github.io/doc/hpp-exec/doxygen-html/index.html).
+[hpp-exec documentation](https://humanoid-path-planner.github.io/hpp-doc/reference/hpp-exec/).
 
 ## Setting up the simulation
 

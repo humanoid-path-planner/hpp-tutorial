@@ -15,7 +15,7 @@ graph. We then use `hpp_exec` to expose the graph segments, attach the Gazebo
 actions for this problem, and execute the segments.
 
 For the full `hpp_exec` API, see the
-[hpp-exec documentation](https://gepetto.github.io/doc/hpp-exec/doxygen-html/index.html).
+[hpp-exec documentation](https://humanoid-path-planner.github.io/hpp-doc/reference/hpp-exec/).
 
 ## Setting up the simulation
 
