@@ -9,6 +9,10 @@ fi
 # Settings required for having nvidia GPU acceleration inside the docker
 DOCKER_GPU_ARGS="--env DISPLAY --env QT_X11_NO_MITSHM=1 --volume=/tmp/.X11-unix:/tmp/.X11-unix:rw"
 
+# D-Bus session started in the container, so that a browser launched from any
+# terminal (for instance by "Show Graph Viewer") opens a tab in the running one
+DOCKER_DBUS_ARGS="-e DBUS_SESSION_BUS_ADDRESS=unix:path=/tmp/dbus-session"
+
 dpkg -l | grep nvidia-container-toolkit &> /dev/null
 HAS_NVIDIA_TOOLKIT=$?
 which nvidia-docker > /dev/null
@@ -38,8 +42,10 @@ xhost +
 $DOCKER_COMMAND \
 $DOCKER_GPU_ARGS \
 $DOCKER_SSH_AUTH_ARGS \
+$DOCKER_DBUS_ARGS \
 $DOCKER_NETWORK_ARGS \
 --privileged \
 -v .:/home/user/devel \
 -v /var/run/docker.sock:/var/run/docker.sock \
---rm --name hpp -it hpp:tuto
+--rm --name hpp -it hpp:tuto \
+bash -c 'dbus-daemon --session --address=$DBUS_SESSION_BUS_ADDRESS --fork; exec bash'

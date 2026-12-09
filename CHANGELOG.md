@@ -6,6 +6,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+- [tutorial_1,6] Start a D-Bus session in the container so that "Show Graph Viewer" opens a new midori tab
 - [tutorials] Update viewer instructions and screenshots for the new viser interface
 - [tutorials] Fix the link to the hpp-exec documentation
 - [tutorial_1] Install libboost-test-dev in Dockerfile.
